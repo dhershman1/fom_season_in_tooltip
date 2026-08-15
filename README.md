@@ -11,7 +11,7 @@ When you hover an item tooltip in-game, the mod appends a row of season icons (s
 Each category can be toggled independently via mod config (`show_on_crops`, `show_on_bugs`, `show_on_fish`), all enabled by default.
 
 > [!Important]
-> A crop/forigable/seed Season are currently pulled from the **description** of the item according to the file, this makes them kind of **fragile** and possible issues may arise when tooltip descriptions are changed or updated.
+> A crop/forigable/seed Season are currently pulled from the **description** of the item within the fiddle .toml, this makes them kind of **fragile** and possible issues may arise when tooltip descriptions are changed or updated.
 
 ## How it works
 

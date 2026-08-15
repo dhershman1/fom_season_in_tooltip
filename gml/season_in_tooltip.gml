@@ -71,6 +71,13 @@ function season_in_tooltip_config() {
     _cfg.show_on_crops = mmapi_config_bool(_src, "show_on_crops", true);
     _cfg.show_on_bugs = mmapi_config_bool(_src, "show_on_bugs", true);
     _cfg.show_on_fish = mmapi_config_bool(_src, "show_on_fish", true);
+    // Support for MMAPI Mod Configs [https://www.nexusmods.com/fieldsofmistria/mods/779]
+    _cfg[$ "__friendly_names"] = {
+      show_on_crops: " Show Seasons on Crops",
+      show_on_bugs: "Show Seasons on Bugs",
+      show_on_fish: "Show Seasons on Fish"
+    };
+
     mmapi_config_write("season_in_tooltip", SEASON_IN_TOOLTIP_CONFIG_VERSION, _cfg);
   } catch (_e) {
     mmapi_warn_rate_limited("season_in_tooltip.config", "season_in_tooltip", "config load failed, using defaults: " + string(_e));

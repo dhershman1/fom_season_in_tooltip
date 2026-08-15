@@ -1,0 +1,12 @@
+{
+  "name": "Season In Tooltip",
+  "author": "Killparadise",
+  "version": "1.0.0",
+  "description": "Adds the growing/active season into the tooltip for crops, bugs, and fish",
+  "minInstallerVersion": "0.14.1",
+  "manifestVersion": 1,
+  "requires_hooks": [
+    "ui.menu_opened",
+    "item.display_description"
+  ]
+}
